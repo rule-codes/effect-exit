@@ -1,0 +1,8 @@
+description: "The exit effect for Swift: ends the process through a swappable effect handler."
+topics:
+  - compositions
+  - effect
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: compositions
