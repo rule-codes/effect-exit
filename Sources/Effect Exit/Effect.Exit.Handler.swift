@@ -1,5 +1,5 @@
-public import Effect
 public import Dependency
+public import Effect
 import Process
 
 extension Effect.Exit {

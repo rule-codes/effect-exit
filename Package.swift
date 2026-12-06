@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Effect Exit", targets: ["Effect Exit"]),
+        .library(name: "Effect Exit", targets: ["Effect Exit"])
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/effect", branch: "main", traits: ["Dependency"]),

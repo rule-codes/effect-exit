@@ -1,5 +1,5 @@
-public import Effect
 public import Dependency
+public import Effect
 
 extension Effect.Exit.Handler {
 
