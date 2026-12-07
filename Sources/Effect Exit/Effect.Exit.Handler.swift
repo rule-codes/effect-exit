@@ -1,10 +1,9 @@
-public import Dependency
 public import Effect
 import Process
 
 extension Effect.Exit {
 
-    public struct Handler: Effect.Handler.`Protocol`, Sendable, Witness.`Protocol` {
+    public struct Handler: Effect.Handler.`Protocol`, Sendable {
         private let _handle: @Sendable (Int32) async -> Never
 
         public init(_ handle: @escaping @Sendable (Int32) async -> Never) {
