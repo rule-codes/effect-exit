@@ -30,7 +30,11 @@ let package = Package(
         ),
         .testTarget(
             name: "Effect Exit Tests",
-            dependencies: [.target(name: "Effect Exit")]
+            dependencies: [
+                .target(name: "Effect Exit"),
+                .product(name: "Dependency", package: "dependency"),
+                .product(name: "Effect", package: "effect"),
+            ]
         ),
     ],
     swiftLanguageModes: [.v6]
