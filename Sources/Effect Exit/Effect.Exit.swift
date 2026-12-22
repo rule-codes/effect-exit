@@ -2,7 +2,7 @@ public import Effect
 
 extension Effect {
 
-    public struct Exit: Effect.`Protocol`, Effect.Handled, Sendable {
+    public struct Exit: Effect.`Protocol`, Sendable {
 
         public let code: Int32
 
@@ -15,13 +15,4 @@ extension Effect {
 extension Effect.Exit {
     public typealias Value = Never
     public typealias Failure = Never
-    public typealias HandlerKey = Handler.Key
-}
-
-extension Effect.Exit {
-
-    @inlinable
-    public static func perform(code: Int32) async -> Never {
-        await Effect.perform(Effect.Exit(code: code))
-    }
 }

@@ -10,10 +10,16 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 - `.package(url: "https://github.com/rule-codes/effect-exit", branch: "main")`
 - `.product(name: "Effect Exit", package: "effect-exit")`
+- `.product(name: "Effect Exit Dependency", package: "effect-exit")`
 
 ## Products
 
 - `Effect Exit` (library)
+- `Effect Exit Dependency` (library)
+
+## Traits
+
+- `Dependency`
 
 ## Platforms
 
@@ -30,6 +36,9 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `Effect.Exit` (struct)
 - `Effect.Exit.Failure` (typealias)
 - `Effect.Exit.Handler` (struct)
+- `Effect.Exit.Value` (typealias)
+
+### Effect_Exit_Dependency
+
 - `Effect.Exit.Handler.Key` (struct)
 - `Effect.Exit.HandlerKey` (typealias)
-- `Effect.Exit.Value` (typealias)
