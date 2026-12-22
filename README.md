@@ -1,7 +1,35 @@
 # effect-exit
 
-Use this package when code should end the process by performing an effect, so that a test can swap the ending for a handler that does not exit. Call `Effect.Exit.perform(code:)`; the handler is read from `Effect.Context` under `Effect.Exit.Handler.Key`. The effect vocabulary and `Effect.Context` are in effect.
+The exit effect: ends the process through an effect handler.
 
-## Laws
+Class: composition.
 
-- `Effect.Exit.Handler.live` ends the process normally with the effect's `code`. The test value of `Effect.Exit.Handler.Key` suspends for ever and never returns, even when cancelled.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/effect-exit", branch: "main")`
+- `.product(name: "Effect Exit", package: "effect-exit")`
+
+## Products
+
+- `Effect Exit` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Effect_Exit
+
+- `Effect.Exit` (struct)
+- `Effect.Exit.Failure` (typealias)
+- `Effect.Exit.Handler` (struct)
+- `Effect.Exit.Handler.Key` (struct)
+- `Effect.Exit.HandlerKey` (typealias)
+- `Effect.Exit.Value` (typealias)
