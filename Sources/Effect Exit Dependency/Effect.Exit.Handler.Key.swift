@@ -5,7 +5,7 @@
 
     extension Effect.Exit.Handler {
 
-        public struct Key {}
+        public enum Key {}
     }
 
     extension Effect.Exit.Handler.Key: Dependency.Key {

@@ -2,7 +2,7 @@ public import Effect
 
 extension Effect {
 
-    public struct Exit: Effect.`Protocol`, Sendable {
+    public struct Exit: Effect.`Protocol`, Swift.Hashable, Sendable {
 
         public let code: Int32
 
