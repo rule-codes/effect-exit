@@ -29,6 +29,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Effect", package: "effect"),
                 .product(name: "Process", package: "process"),
+                .product(name: "Process Current", package: "process"),
             ]
         ),
         .target(
