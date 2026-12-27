@@ -1,0 +1,9 @@
+[
+  {
+    "place": "Sources/Effect Exit Dependency/Effect.Exit.swift perform call",
+    "digest": "7869f2f115d019e0-5e61915cd422cf17",
+    "claim": "safe",
+    "reason": "The stop below is for a key whose value reads that same key while it is being made. The key here is `Effect.Exit.Handler.Key`: its `liveValue` gives the stored `Effect.Exit.Handler.live`, its `testValue` makes a handler from a closure, and neither getter reads a key.",
+    "writer": 9614
+  }
+]
