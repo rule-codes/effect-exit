@@ -14,10 +14,7 @@
 
         public static var testValue: Effect.Exit.Handler {
             Effect.Exit.Handler { _ in
-                let (suspension, continuation) = AsyncStream<Never>.makeStream()
-                for await _ in suspension {}
-                continuation.finish()
-                await withCheckedContinuation { (_: CheckedContinuation<Never, Never>) in }
+                await unsafe withUnsafeContinuation { (_: UnsafeContinuation<Never, Never>) in }
             }
         }
     }
