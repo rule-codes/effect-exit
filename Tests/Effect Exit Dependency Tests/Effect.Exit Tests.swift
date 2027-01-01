@@ -3,9 +3,10 @@
     import Effect
     import Effect_Exit
     import Effect_Exit_Dependency
+    import Standard_Library_Extensions_Test_Support
     import Testing
 
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `the live handler ends the process with the effect's code`() async {
         await #expect(processExitsWith: .exitCode(3)) {
             await withDependencies {
@@ -16,7 +17,7 @@
         }
     }
 
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `the test handler never ends the process`() async {
         await #expect(processExitsWith: .success) {
             let handled = Task.immediate {

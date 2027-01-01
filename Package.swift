@@ -22,6 +22,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/effect", branch: "main", traits: [.trait(name: "Dependency", condition: .when(traits: ["Dependency"]))]),
         .package(url: "https://github.com/rule-codes/dependency", branch: "main"),
         .package(url: "https://github.com/rule-codes/process", branch: "main"),
+        .package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main"),
     ],
     targets: [
         .target(
@@ -55,6 +56,7 @@ let package = Package(
                 .target(name: "Effect Exit Dependency"),
                 .product(name: "Effect", package: "effect"),
                 .product(name: "Dependency", package: "dependency", condition: .when(traits: ["Dependency"])),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ]
         ),
     ],
