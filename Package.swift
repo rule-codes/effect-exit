@@ -56,7 +56,7 @@ let package = Package(
                 .target(name: "Effect Exit Dependency"),
                 .product(name: "Effect", package: "effect"),
                 .product(name: "Dependency", package: "dependency", condition: .when(traits: ["Dependency"])),
-                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions", condition: .when(traits: ["Dependency"])),
             ]
         ),
     ],
